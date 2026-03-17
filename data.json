@@ -1,0 +1,77 @@
+{
+  "logo": "logo.png",
+  "menu": [
+    {"title": "Home", "link": "index.html"},
+    {"title": "Stats", "link": "index.html#stats"},
+    {"title": "Games", "link": "index.html#games"},
+    {"title": "Satta Search", "link": "index.html#search"},
+    {"title": "Settings", "link": "admin.html"}
+  ],
+  "pages": {
+    "home": {
+      "heading": "Welcome to the Game Portal",
+      "content": "Start your game or check your stats!"
+    },
+    "stats": {
+      "heading": "Your Stats",
+      "charts": {
+        "scoreChart": [
+          {"name": "Level 1", "score": 50},
+          {"name": "Level 2", "score": 80},
+          {"name": "Level 3", "score": 70},
+          {"name": "Level 4", "score": 90},
+          {"name": "Level 5", "score": 60}
+        ],
+        "timePlayedChart": [
+          {"day": "Mon", "minutes": 40},
+          {"day": "Tue", "minutes": 60},
+          {"day": "Wed", "minutes": 30},
+          {"day": "Thu", "minutes": 50},
+          {"day": "Fri", "minutes": 70}
+        ]
+      }
+    },
+    "games": {
+      "heading": "Game Time",
+      "games": [
+        {"name": "Game 1", "time": "10:00"},
+        {"name": "Game 2", "time": "10:30"},
+        {"name": "Game 3", "time": "11:00"},
+        {"name": "Game 4", "time": "11:30"},
+        {"name": "Game 5", "time": "12:00"},
+        {"name": "Game 6", "time": "12:30"},
+        {"name": "Game 7", "time": "13:00"},
+        {"name": "Game 8", "time": "13:30"},
+        {"name": "Game 9", "time": "14:00"},
+        {"name": "Game 10", "time": "14:30"},
+        {"name": "Game 11", "time": "15:00"},
+        {"name": "Game 12", "time": "15:30"},
+        {"name": "Game 13", "time": "16:00"},
+        {"name": "Game 14", "time": "16:30"},
+        {"name": "Game 15", "time": "17:00"},
+        {"name": "Game 16", "time": "17:30"},
+        {"name": "Game 17", "time": "18:00"},
+        {"name": "Game 18", "time": "18:30"},
+        {"name": "Game 19", "time": "19:00"},
+        {"name": "Game 20", "time": "19:30"}
+      ]
+    },
+    "search": {
+      "heading": "Satta Name Search",
+      "sattaNames": [
+        {"name": "Satta King", "status":"active"},
+        {"name": "Desi Satta", "status":"active"},
+        {"name": "Mato Satta", "status":"inactive"},
+        {"name": "Mahesh Satta", "status":"active"},
+        {"name": "Avinsh Satta", "status":"inactive"},
+        {"name": "Classic Satta", "status":"active"},
+        {"name": "Online Satta", "status":"active"}
+      ]
+    }
+  },
+  "users": [
+    {"name": "Mato", "score": 120, "lastPlayed": "2026-03-16"},
+    {"name": "Mahesh", "score": 90, "lastPlayed": "2026-03-16"},
+    {"name": "Avinsh", "score": 110, "lastPlayed": "2026-03-16"}
+  ]
+}

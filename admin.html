@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Panel</h1>
+  </header>
+
+  <section>
+    <h2>Update Home Heading</h2>
+    <input type="text" id="newHeading" placeholder="Enter Home Heading">
+    <button onclick="updateHeading()">Update Heading</button>
+  </section>
+
+  <section>
+    <h2>Edit Games</h2>
+    <div id="gamesListAdmin"></div>
+    <input type="text" id="newGameName" placeholder="Game Name">
+    <input type="text" id="newGameTime" placeholder="Game Time">
+    <button onclick="addGameAdmin()">Add Game</button>
+  </section>
+
+  <section>
+    <h2>Edit Users</h2>
+    <div id="usersAdmin"></div>
+  </section>
+
+  <section>
+    <h2>Edit Satta Names</h2>
+    <div id="sattaAdmin"></div>
+    <input type="text" id="newSattaName" placeholder="Satta Name">
+    <select id="newSattaStatus">
+      <option value="active">Active</option>
+      <option value="inactive">Inactive</option>
+    </select>
+    <button onclick="addSattaAdmin()">Add Satta Name</button>
+  </section>
+
+  <script src="admin.js"></script>
+</body>
+</html>

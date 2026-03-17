@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Game Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="chart.min.js"></script>
+</head>
+<body>
+
+<header>
+  <img id="logo" src="logo.png" alt="Logo" height="50">
+  <h1 id="heading">Welcome</h1>
+</header>
+
+<div class="sidebar" id="sidebar"></div>
+
+<div id="content">
+  <p id="contentText"></p>
+
+  <div id="charts">
+    <canvas id="scoreChart"></canvas>
+    <canvas id="timeChart"></canvas>
+  </div>
+
+  <div id="gamesList"></div>
+
+  <h2 id="searchHeading"></h2>
+  <input type="text" id="sattaSearch" placeholder="Search Satta Name">
+  <div id="searchResults"></div>
+
+  <div id="usersList"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

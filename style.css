@@ -1,0 +1,9 @@
+body { margin:0; font-family:sans-serif; }
+header { display:flex; align-items:center; padding:10px; background:#111; color:white; }
+header img { margin-right:10px; }
+.sidebar { width:200px; float:left; background:#222; height:100vh; color:white; padding:10px; transition:0.3s; }
+.sidebar button { display:block; margin-bottom:5px; width:100%; padding:10px; background:none; border:none; color:white; cursor:pointer; transition:0.2s; }
+.sidebar button:hover { background:#444; }
+#content { margin-left:200px; padding:20px; }
+#charts { display:flex; gap:30px; margin-top:20px; }
+canvas { background:white; border:1px solid #ccc; }
